@@ -1,0 +1,15 @@
+D:\C#\N-Tier Arcitecture\Business Tier\bin\Debug\net8.0\Business Tier.deps.json
+D:\C#\N-Tier Arcitecture\Business Tier\bin\Debug\net8.0\Business Tier.dll
+D:\C#\N-Tier Arcitecture\Business Tier\bin\Debug\net8.0\Business Tier.pdb
+D:\C#\N-Tier Arcitecture\Business Tier\bin\Debug\net8.0\DataAccess Tier.dll
+D:\C#\N-Tier Arcitecture\Business Tier\bin\Debug\net8.0\DataAccess Tier.pdb
+D:\C#\N-Tier Arcitecture\Business Tier\obj\Debug\net8.0\Business Tier.csproj.AssemblyReference.cache
+D:\C#\N-Tier Arcitecture\Business Tier\obj\Debug\net8.0\Business Tier.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#\N-Tier Arcitecture\Business Tier\obj\Debug\net8.0\Business Tier.AssemblyInfoInputs.cache
+D:\C#\N-Tier Arcitecture\Business Tier\obj\Debug\net8.0\Business Tier.AssemblyInfo.cs
+D:\C#\N-Tier Arcitecture\Business Tier\obj\Debug\net8.0\Business Tier.csproj.CoreCompileInputs.cache
+D:\C#\N-Tier Arcitecture\Business Tier\obj\Debug\net8.0\Business.29F722DD.Up2Date
+D:\C#\N-Tier Arcitecture\Business Tier\obj\Debug\net8.0\Business Tier.dll
+D:\C#\N-Tier Arcitecture\Business Tier\obj\Debug\net8.0\refint\Business Tier.dll
+D:\C#\N-Tier Arcitecture\Business Tier\obj\Debug\net8.0\Business Tier.pdb
+D:\C#\N-Tier Arcitecture\Business Tier\obj\Debug\net8.0\ref\Business Tier.dll
