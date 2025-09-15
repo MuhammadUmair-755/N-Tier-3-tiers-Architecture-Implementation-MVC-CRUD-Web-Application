@@ -3,16 +3,12 @@
   "WorkspaceRootPath": "D:\\C#\\N-Tier Arcitecture\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{0ABF7E01-1042-4CFF-98A7-83CFD7E65568}|N-Tier Arcitecture\\N-Tier Arcitecture.csproj|d:\\c#\\n-tier arcitecture\\n-tier arcitecture\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0ABF7E01-1042-4CFF-98A7-83CFD7E65568}|N-Tier Arcitecture\\N-Tier Arcitecture.csproj|solutionrelative:n-tier arcitecture\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{0ABF7E01-1042-4CFF-98A7-83CFD7E65568}|N-Tier Arcitecture\\N_Tier_Arcitecture.csproj|d:\\c#\\n-tier arcitecture\\n-tier arcitecture\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ABF7E01-1042-4CFF-98A7-83CFD7E65568}|N-Tier Arcitecture\\N_Tier_Arcitecture.csproj|solutionrelative:n-tier arcitecture\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{DBD78D99-B46D-4D7B-9CEC-86653728ED93}|Business Tier\\Business Tier.csproj|d:\\c#\\n-tier arcitecture\\business tier\\iservices\\istudentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DBD78D99-B46D-4D7B-9CEC-86653728ED93}|Business Tier\\Business Tier.csproj|solutionrelative:business tier\\iservices\\istudentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0ABF7E01-1042-4CFF-98A7-83CFD7E65568}|N-Tier Arcitecture\\N-Tier Arcitecture.csproj|d:\\c#\\n-tier arcitecture\\n-tier arcitecture\\viewmodelmappers\\studentviewmodelmapper\\studentviewmodelmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0ABF7E01-1042-4CFF-98A7-83CFD7E65568}|N-Tier Arcitecture\\N-Tier Arcitecture.csproj|solutionrelative:n-tier arcitecture\\viewmodelmappers\\studentviewmodelmapper\\studentviewmodelmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{DBD78D99-B46D-4D7B-9CEC-86653728ED93}|Business Tier\\Business Tier.csproj|d:\\c#\\n-tier arcitecture\\business tier\\services\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -27,10 +23,6 @@
       "RelativeMoniker": "D:0:0:{AF62D926-F8AE-4173-A079-0F900C6B2072}|DataAccess Tier\\DataAccess Tier.csproj|solutionrelative:dataaccess tier\\repositories\\studentdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0ABF7E01-1042-4CFF-98A7-83CFD7E65568}|N-Tier Arcitecture\\N-Tier Arcitecture.csproj|d:\\c#\\n-tier arcitecture\\n-tier arcitecture\\viewmodeltodtomapper\\studentvmtodto\\studentvmtodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0ABF7E01-1042-4CFF-98A7-83CFD7E65568}|N-Tier Arcitecture\\N-Tier Arcitecture.csproj|solutionrelative:n-tier arcitecture\\viewmodeltodtomapper\\studentvmtodto\\studentvmtodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{DBD78D99-B46D-4D7B-9CEC-86653728ED93}|Business Tier\\Business Tier.csproj|d:\\c#\\n-tier arcitecture\\business tier\\mappers\\studentmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DBD78D99-B46D-4D7B-9CEC-86653728ED93}|Business Tier\\Business Tier.csproj|solutionrelative:business tier\\mappers\\studentmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -39,40 +31,48 @@
       "RelativeMoniker": "D:0:0:{DBD78D99-B46D-4D7B-9CEC-86653728ED93}|Business Tier\\Business Tier.csproj|solutionrelative:business tier\\dtos\\studentdto\\studentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0ABF7E01-1042-4CFF-98A7-83CFD7E65568}|N-Tier Arcitecture\\N-Tier Arcitecture.csproj|d:\\c#\\n-tier arcitecture\\n-tier arcitecture\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0ABF7E01-1042-4CFF-98A7-83CFD7E65568}|N-Tier Arcitecture\\N-Tier Arcitecture.csproj|solutionrelative:n-tier arcitecture\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0ABF7E01-1042-4CFF-98A7-83CFD7E65568}|N-Tier Arcitecture\\N-Tier Arcitecture.csproj|d:\\c#\\n-tier arcitecture\\n-tier arcitecture\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{0ABF7E01-1042-4CFF-98A7-83CFD7E65568}|N-Tier Arcitecture\\N-Tier Arcitecture.csproj|solutionrelative:n-tier arcitecture\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0ABF7E01-1042-4CFF-98A7-83CFD7E65568}|N-Tier Arcitecture\\N-Tier Arcitecture.csproj|d:\\c#\\n-tier arcitecture\\n-tier arcitecture\\views\\student\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{0ABF7E01-1042-4CFF-98A7-83CFD7E65568}|N-Tier Arcitecture\\N-Tier Arcitecture.csproj|solutionrelative:n-tier arcitecture\\views\\student\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{AF62D926-F8AE-4173-A079-0F900C6B2072}|DataAccess Tier\\DataAccess Tier.csproj|d:\\c#\\n-tier arcitecture\\dataaccess tier\\irepositories\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{AF62D926-F8AE-4173-A079-0F900C6B2072}|DataAccess Tier\\DataAccess Tier.csproj|solutionrelative:dataaccess tier\\irepositories\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0ABF7E01-1042-4CFF-98A7-83CFD7E65568}|N-Tier Arcitecture\\N-Tier Arcitecture.csproj|d:\\c#\\n-tier arcitecture\\n-tier arcitecture\\views\\student\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{0ABF7E01-1042-4CFF-98A7-83CFD7E65568}|N-Tier Arcitecture\\N-Tier Arcitecture.csproj|solutionrelative:n-tier arcitecture\\views\\student\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{AF62D926-F8AE-4173-A079-0F900C6B2072}|DataAccess Tier\\DataAccess Tier.csproj|d:\\c#\\n-tier arcitecture\\dataaccess tier\\entities\\studententity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{AF62D926-F8AE-4173-A079-0F900C6B2072}|DataAccess Tier\\DataAccess Tier.csproj|solutionrelative:dataaccess tier\\entities\\studententity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0ABF7E01-1042-4CFF-98A7-83CFD7E65568}|N-Tier Arcitecture\\N-Tier Arcitecture.csproj|d:\\c#\\n-tier arcitecture\\n-tier arcitecture\\views\\student\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{0ABF7E01-1042-4CFF-98A7-83CFD7E65568}|N-Tier Arcitecture\\N-Tier Arcitecture.csproj|solutionrelative:n-tier arcitecture\\views\\student\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{0ABF7E01-1042-4CFF-98A7-83CFD7E65568}|N-Tier Arcitecture\\N_Tier_Arcitecture.csproj|d:\\c#\\n-tier arcitecture\\n-tier arcitecture\\viewmodelmappers\\studentviewmodelmapper\\studentviewmodelmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ABF7E01-1042-4CFF-98A7-83CFD7E65568}|N-Tier Arcitecture\\N_Tier_Arcitecture.csproj|solutionrelative:n-tier arcitecture\\viewmodelmappers\\studentviewmodelmapper\\studentviewmodelmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0ABF7E01-1042-4CFF-98A7-83CFD7E65568}|N-Tier Arcitecture\\N-Tier Arcitecture.csproj|d:\\c#\\n-tier arcitecture\\n-tier arcitecture\\viewmodels\\studentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0ABF7E01-1042-4CFF-98A7-83CFD7E65568}|N-Tier Arcitecture\\N-Tier Arcitecture.csproj|solutionrelative:n-tier arcitecture\\viewmodels\\studentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{0ABF7E01-1042-4CFF-98A7-83CFD7E65568}|N-Tier Arcitecture\\N_Tier_Arcitecture.csproj|d:\\c#\\n-tier arcitecture\\n-tier arcitecture\\views\\student\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0ABF7E01-1042-4CFF-98A7-83CFD7E65568}|N-Tier Arcitecture\\N_Tier_Arcitecture.csproj|solutionrelative:n-tier arcitecture\\views\\student\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0ABF7E01-1042-4CFF-98A7-83CFD7E65568}|N-Tier Arcitecture\\N-Tier Arcitecture.csproj|d:\\c#\\n-tier arcitecture\\n-tier arcitecture\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{0ABF7E01-1042-4CFF-98A7-83CFD7E65568}|N-Tier Arcitecture\\N-Tier Arcitecture.csproj|solutionrelative:n-tier arcitecture\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{0ABF7E01-1042-4CFF-98A7-83CFD7E65568}|N-Tier Arcitecture\\N_Tier_Arcitecture.csproj|d:\\c#\\n-tier arcitecture\\n-tier arcitecture\\views\\student\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0ABF7E01-1042-4CFF-98A7-83CFD7E65568}|N-Tier Arcitecture\\N_Tier_Arcitecture.csproj|solutionrelative:n-tier arcitecture\\views\\student\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ABF7E01-1042-4CFF-98A7-83CFD7E65568}|N-Tier Arcitecture\\N_Tier_Arcitecture.csproj|d:\\c#\\n-tier arcitecture\\n-tier arcitecture\\views\\student\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0ABF7E01-1042-4CFF-98A7-83CFD7E65568}|N-Tier Arcitecture\\N_Tier_Arcitecture.csproj|solutionrelative:n-tier arcitecture\\views\\student\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ABF7E01-1042-4CFF-98A7-83CFD7E65568}|N-Tier Arcitecture\\N_Tier_Arcitecture.csproj|d:\\c#\\n-tier arcitecture\\n-tier arcitecture\\viewmodeltodtomapper\\studentvmtodto\\studentvmtodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ABF7E01-1042-4CFF-98A7-83CFD7E65568}|N-Tier Arcitecture\\N_Tier_Arcitecture.csproj|solutionrelative:n-tier arcitecture\\viewmodeltodtomapper\\studentvmtodto\\studentvmtodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ABF7E01-1042-4CFF-98A7-83CFD7E65568}|N-Tier Arcitecture\\N_Tier_Arcitecture.csproj|d:\\c#\\n-tier arcitecture\\n-tier arcitecture\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0ABF7E01-1042-4CFF-98A7-83CFD7E65568}|N-Tier Arcitecture\\N_Tier_Arcitecture.csproj|solutionrelative:n-tier arcitecture\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ABF7E01-1042-4CFF-98A7-83CFD7E65568}|N-Tier Arcitecture\\N_Tier_Arcitecture.csproj|d:\\c#\\n-tier arcitecture\\n-tier arcitecture\\viewmodels\\studentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ABF7E01-1042-4CFF-98A7-83CFD7E65568}|N-Tier Arcitecture\\N_Tier_Arcitecture.csproj|solutionrelative:n-tier arcitecture\\viewmodels\\studentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ABF7E01-1042-4CFF-98A7-83CFD7E65568}|N-Tier Arcitecture\\N_Tier_Arcitecture.csproj|d:\\c#\\n-tier arcitecture\\n-tier arcitecture\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ABF7E01-1042-4CFF-98A7-83CFD7E65568}|N-Tier Arcitecture\\N_Tier_Arcitecture.csproj|solutionrelative:n-tier arcitecture\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ABF7E01-1042-4CFF-98A7-83CFD7E65568}|N-Tier Arcitecture\\N_Tier_Arcitecture.csproj|d:\\c#\\n-tier arcitecture\\n-tier arcitecture\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0ABF7E01-1042-4CFF-98A7-83CFD7E65568}|N-Tier Arcitecture\\N_Tier_Arcitecture.csproj|solutionrelative:n-tier arcitecture\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     }
   ],
   "DocumentGroupContainers": [
@@ -90,7 +90,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 4,
               "Title": "StudentDBContext.cs",
               "DocumentMoniker": "D:\\C#\\N-Tier Arcitecture\\DataAccess Tier\\Repositories\\StudentDBContext.cs",
               "RelativeDocumentMoniker": "DataAccess Tier\\Repositories\\StudentDBContext.cs",
@@ -98,12 +98,11 @@
               "RelativeToolTip": "DataAccess Tier\\Repositories\\StudentDBContext.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-10T21:35:57.417Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-10T21:35:57.417Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 9,
               "Title": "StudentViewModelMapper.cs",
               "DocumentMoniker": "D:\\C#\\N-Tier Arcitecture\\N-Tier Arcitecture\\ViewModelMappers\\StudentViewModelMapper\\StudentViewModelMapper.cs",
               "RelativeDocumentMoniker": "N-Tier Arcitecture\\ViewModelMappers\\StudentViewModelMapper\\StudentViewModelMapper.cs",
@@ -111,8 +110,7 @@
               "RelativeToolTip": "N-Tier Arcitecture\\ViewModelMappers\\StudentViewModelMapper\\StudentViewModelMapper.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-11T09:38:35.796Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-11T09:38:35.796Z"
             },
             {
               "$type": "Document",
@@ -124,12 +122,11 @@
               "RelativeToolTip": "Business Tier\\IServices\\IStudentService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-11T08:21:10.537Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-11T08:21:10.537Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 10,
               "Title": "Create.cshtml",
               "DocumentMoniker": "D:\\C#\\N-Tier Arcitecture\\N-Tier Arcitecture\\Views\\Student\\Create.cshtml",
               "RelativeDocumentMoniker": "N-Tier Arcitecture\\Views\\Student\\Create.cshtml",
@@ -137,8 +134,7 @@
               "RelativeToolTip": "N-Tier Arcitecture\\Views\\Student\\Create.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-09-11T09:59:34.92Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-11T09:59:34.92Z"
             },
             {
               "$type": "Document",
@@ -148,14 +144,14 @@
               "RelativeDocumentMoniker": "N-Tier Arcitecture\\Controllers\\StudentController.cs",
               "ToolTip": "D:\\C#\\N-Tier Arcitecture\\N-Tier Arcitecture\\Controllers\\StudentController.cs",
               "RelativeToolTip": "N-Tier Arcitecture\\Controllers\\StudentController.cs",
-              "ViewState": "AgIAAEYAAAAAAAAAAAAIwEwAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAkwEwAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-11T08:43:04.999Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 2,
               "Title": "StudentService.cs",
               "DocumentMoniker": "D:\\C#\\N-Tier Arcitecture\\Business Tier\\Services\\StudentService.cs",
               "RelativeDocumentMoniker": "Business Tier\\Services\\StudentService.cs",
@@ -163,12 +159,11 @@
               "RelativeToolTip": "Business Tier\\Services\\StudentService.cs",
               "ViewState": "AgIAACcAAAAAAAAAAAAAACwAAAA1AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-11T08:21:24.395Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-11T08:21:24.395Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 3,
               "Title": "GenericRepository.cs",
               "DocumentMoniker": "D:\\C#\\N-Tier Arcitecture\\DataAccess Tier\\Repositories\\GenericRepository.cs",
               "RelativeDocumentMoniker": "DataAccess Tier\\Repositories\\GenericRepository.cs",
@@ -176,12 +171,11 @@
               "RelativeToolTip": "DataAccess Tier\\Repositories\\GenericRepository.cs",
               "ViewState": "AgIAACAAAAAAAAAAAAAiwDQAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-11T08:13:18.975Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-11T08:13:18.975Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 11,
               "Title": "Edit.cshtml",
               "DocumentMoniker": "D:\\C#\\N-Tier Arcitecture\\N-Tier Arcitecture\\Views\\Student\\Edit.cshtml",
               "RelativeDocumentMoniker": "N-Tier Arcitecture\\Views\\Student\\Edit.cshtml",
@@ -189,12 +183,11 @@
               "RelativeToolTip": "N-Tier Arcitecture\\Views\\Student\\Edit.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAzAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-09-11T11:14:37.473Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-11T11:14:37.473Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 12,
               "Title": "Delete.cshtml",
               "DocumentMoniker": "D:\\C#\\N-Tier Arcitecture\\N-Tier Arcitecture\\Views\\Student\\Delete.cshtml",
               "RelativeDocumentMoniker": "N-Tier Arcitecture\\Views\\Student\\Delete.cshtml",
@@ -202,12 +195,11 @@
               "RelativeToolTip": "N-Tier Arcitecture\\Views\\Student\\Delete.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-09-11T12:21:38.35Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-11T12:21:38.35Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 13,
               "Title": "StudentVMtoDto.cs",
               "DocumentMoniker": "D:\\C#\\N-Tier Arcitecture\\N-Tier Arcitecture\\ViewModelToDtoMapper\\StudentVMtoDto\\StudentVMtoDto.cs",
               "RelativeDocumentMoniker": "N-Tier Arcitecture\\ViewModelToDtoMapper\\StudentVMtoDto\\StudentVMtoDto.cs",
@@ -215,12 +207,11 @@
               "RelativeToolTip": "N-Tier Arcitecture\\ViewModelToDtoMapper\\StudentVMtoDto\\StudentVMtoDto.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAuwBgAAAAiAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-11T13:18:05.496Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-11T13:18:05.496Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 14,
               "Title": "Index.cshtml",
               "DocumentMoniker": "D:\\C#\\N-Tier Arcitecture\\N-Tier Arcitecture\\Views\\Student\\Index.cshtml",
               "RelativeDocumentMoniker": "N-Tier Arcitecture\\Views\\Student\\Index.cshtml",
@@ -228,12 +219,11 @@
               "RelativeToolTip": "N-Tier Arcitecture\\Views\\Student\\Index.cshtml",
               "ViewState": "AgIAACYAAAAAAAAAAAAswC8AAAA/AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-09-11T08:52:08.687Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-11T08:52:08.687Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 7,
               "Title": "IGenericRepository.cs",
               "DocumentMoniker": "D:\\C#\\N-Tier Arcitecture\\DataAccess Tier\\IRepositories\\IGenericRepository.cs",
               "RelativeDocumentMoniker": "DataAccess Tier\\IRepositories\\IGenericRepository.cs",
@@ -241,12 +231,11 @@
               "RelativeToolTip": "DataAccess Tier\\IRepositories\\IGenericRepository.cs",
               "ViewState": "AgIAAAkAAAAAAAAAAAAgwA4AAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-11T08:11:57.262Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-11T08:11:57.262Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 15,
               "Title": "StudentViewModel.cs",
               "DocumentMoniker": "D:\\C#\\N-Tier Arcitecture\\N-Tier Arcitecture\\ViewModels\\StudentViewModel.cs",
               "RelativeDocumentMoniker": "N-Tier Arcitecture\\ViewModels\\StudentViewModel.cs",
@@ -254,12 +243,11 @@
               "RelativeToolTip": "N-Tier Arcitecture\\ViewModels\\StudentViewModel.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAAiAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-10T21:32:45.026Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-10T21:32:45.026Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 5,
               "Title": "StudentMapper.cs",
               "DocumentMoniker": "D:\\C#\\N-Tier Arcitecture\\Business Tier\\Mappers\\StudentMapper.cs",
               "RelativeDocumentMoniker": "Business Tier\\Mappers\\StudentMapper.cs",
@@ -267,12 +255,11 @@
               "RelativeToolTip": "Business Tier\\Mappers\\StudentMapper.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA8AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-11T09:27:04.054Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-11T09:27:04.054Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 6,
               "Title": "StudentDto.cs",
               "DocumentMoniker": "D:\\C#\\N-Tier Arcitecture\\Business Tier\\DTOs\\StudentDto\\StudentDto.cs",
               "RelativeDocumentMoniker": "Business Tier\\DTOs\\StudentDto\\StudentDto.cs",
@@ -280,12 +267,11 @@
               "RelativeToolTip": "Business Tier\\DTOs\\StudentDto\\StudentDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-11T09:23:20.646Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-11T09:23:20.646Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 8,
               "Title": "StudentEntity.cs",
               "DocumentMoniker": "D:\\C#\\N-Tier Arcitecture\\DataAccess Tier\\Entities\\StudentEntity.cs",
               "RelativeDocumentMoniker": "DataAccess Tier\\Entities\\StudentEntity.cs",
@@ -293,12 +279,11 @@
               "RelativeToolTip": "DataAccess Tier\\Entities\\StudentEntity.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-10T21:33:48.081Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-10T21:33:48.081Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 16,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\C#\\N-Tier Arcitecture\\N-Tier Arcitecture\\Program.cs",
               "RelativeDocumentMoniker": "N-Tier Arcitecture\\Program.cs",
@@ -306,8 +291,7 @@
               "RelativeToolTip": "N-Tier Arcitecture\\Program.cs",
               "ViewState": "AgIAAA4AAAAAAAAAAAAIwBAAAABHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-10T21:38:08.963Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-10T21:38:08.963Z"
             },
             {
               "$type": "Document",
@@ -319,8 +303,7 @@
               "RelativeToolTip": "N-Tier Arcitecture\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-09-10T21:22:41.913Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-10T21:22:41.913Z"
             }
           ]
         }

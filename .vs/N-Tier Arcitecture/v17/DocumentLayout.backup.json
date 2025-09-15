@@ -3,12 +3,12 @@
   "WorkspaceRootPath": "D:\\C#\\N-Tier Arcitecture\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{DBD78D99-B46D-4D7B-9CEC-86653728ED93}|Business Tier\\Business Tier.csproj|d:\\c#\\n-tier arcitecture\\business tier\\iservices\\istudentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DBD78D99-B46D-4D7B-9CEC-86653728ED93}|Business Tier\\Business Tier.csproj|solutionrelative:business tier\\iservices\\istudentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{0ABF7E01-1042-4CFF-98A7-83CFD7E65568}|N-Tier Arcitecture\\N-Tier Arcitecture.csproj|d:\\c#\\n-tier arcitecture\\n-tier arcitecture\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0ABF7E01-1042-4CFF-98A7-83CFD7E65568}|N-Tier Arcitecture\\N-Tier Arcitecture.csproj|solutionrelative:n-tier arcitecture\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBD78D99-B46D-4D7B-9CEC-86653728ED93}|Business Tier\\Business Tier.csproj|d:\\c#\\n-tier arcitecture\\business tier\\iservices\\istudentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBD78D99-B46D-4D7B-9CEC-86653728ED93}|Business Tier\\Business Tier.csproj|solutionrelative:business tier\\iservices\\istudentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{0ABF7E01-1042-4CFF-98A7-83CFD7E65568}|N-Tier Arcitecture\\N-Tier Arcitecture.csproj|d:\\c#\\n-tier arcitecture\\n-tier arcitecture\\viewmodelmappers\\studentviewmodelmapper\\studentviewmodelmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -90,32 +90,6 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "StudentService.cs",
-              "DocumentMoniker": "D:\\C#\\N-Tier Arcitecture\\Business Tier\\Services\\StudentService.cs",
-              "RelativeDocumentMoniker": "Business Tier\\Services\\StudentService.cs",
-              "ToolTip": "D:\\C#\\N-Tier Arcitecture\\Business Tier\\Services\\StudentService.cs",
-              "RelativeToolTip": "Business Tier\\Services\\StudentService.cs",
-              "ViewState": "AgIAACcAAAAAAAAAAAAAACwAAAA1AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-11T08:21:24.395Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "StudentController.cs",
-              "DocumentMoniker": "D:\\C#\\N-Tier Arcitecture\\N-Tier Arcitecture\\Controllers\\StudentController.cs",
-              "RelativeDocumentMoniker": "N-Tier Arcitecture\\Controllers\\StudentController.cs",
-              "ToolTip": "D:\\C#\\N-Tier Arcitecture\\N-Tier Arcitecture\\Controllers\\StudentController.cs",
-              "RelativeToolTip": "N-Tier Arcitecture\\Controllers\\StudentController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-11T08:43:04.999Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 5,
               "Title": "StudentDBContext.cs",
               "DocumentMoniker": "D:\\C#\\N-Tier Arcitecture\\DataAccess Tier\\Repositories\\StudentDBContext.cs",
@@ -142,7 +116,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "IStudentService.cs",
               "DocumentMoniker": "D:\\C#\\N-Tier Arcitecture\\Business Tier\\IServices\\IStudentService.cs",
               "RelativeDocumentMoniker": "Business Tier\\IServices\\IStudentService.cs",
@@ -164,6 +138,32 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2025-09-11T09:59:34.92Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "D:\\C#\\N-Tier Arcitecture\\N-Tier Arcitecture\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "N-Tier Arcitecture\\Controllers\\StudentController.cs",
+              "ToolTip": "D:\\C#\\N-Tier Arcitecture\\N-Tier Arcitecture\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "N-Tier Arcitecture\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAIwEwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T08:43:04.999Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StudentService.cs",
+              "DocumentMoniker": "D:\\C#\\N-Tier Arcitecture\\Business Tier\\Services\\StudentService.cs",
+              "RelativeDocumentMoniker": "Business Tier\\Services\\StudentService.cs",
+              "ToolTip": "D:\\C#\\N-Tier Arcitecture\\Business Tier\\Services\\StudentService.cs",
+              "RelativeToolTip": "Business Tier\\Services\\StudentService.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAACwAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T08:21:24.395Z",
               "EditorCaption": ""
             },
             {
